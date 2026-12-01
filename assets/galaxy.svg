@@ -375,9 +375,9 @@
 <text class="lbl" x="8" y="3.5">cyber-learn</text>
 </g>
 <g><animateMotion dur="412.2s" repeatCount="indefinite" path="M625.6 419.9A391.3 156.5 0 1 1 274.4 140.1A391.3 156.5 0 1 1 625.6 419.9"/>
-<circle class="pulse" r="11.7" fill="none" stroke="#3572A5" stroke-width="1.4"/>
-<circle class="st" r="21.6" fill="url(#s4)" style="animation-delay:-1.2s"/>
-<text class="lbl" x="13.3" y="3.5">behind-image</text>
+<circle class="pulse" r="11.9" fill="none" stroke="#3572A5" stroke-width="1.4"/>
+<circle class="st" r="22.1" fill="url(#s4)" style="animation-delay:-1.2s"/>
+<text class="lbl" x="13.5" y="3.5">behind-image</text>
 </g>
 <g><animateMotion dur="421.3s" repeatCount="indefinite" path="M844.9 296.2A397 158.8 0 1 1 55.1 263.8A397 158.8 0 1 1 844.9 296.2"/>
 <circle class="pulse" r="5.1" fill="none" stroke="#3572A5" stroke-width="1.4"/>
@@ -386,8 +386,8 @@
 </g>
 <text class="big" x="28" y="40">NHANVU0901</text>
 <text class="hud" x="28" y="60">// repo galaxy · radius = age · size = commits</text>
-<text class="hud" x="872" y="40" text-anchor="end">sync 2026-11-30</text>
-<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,302</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
+<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-01</text>
+<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,336</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
 <circle cx="835.2" cy="56" r="4" fill="#41b883"/>
 <text class="hud" x="843.2" y="60">Vue</text>
 <circle cx="747.2" cy="56" r="4" fill="#f1e05a"/>
