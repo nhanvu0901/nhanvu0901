@@ -335,9 +335,9 @@
 <text class="lbl" x="11.7" y="3.5">automation-seeding</text>
 </g>
 <g><animateMotion dur="324s" repeatCount="indefinite" path="M497.3 148.1A333.2 133.3 0 1 1 402.7 411.9A333.2 133.3 0 1 1 497.3 148.1"/>
-<circle class="pulse" r="13.6" fill="none" stroke="#3572A5" stroke-width="1.4"/>
-<circle class="st" r="25.3" fill="url(#s4)" style="animation-delay:-2.8s"/>
-<text class="lbl" x="14.7" y="3.5">comic-book-pipeline</text>
+<circle class="pulse" r="13.7" fill="none" stroke="#3572A5" stroke-width="1.4"/>
+<circle class="st" r="25.4" fill="url(#s4)" style="animation-delay:-2.8s"/>
+<text class="lbl" x="14.8" y="3.5">comic-book-pipeline</text>
 </g>
 <g><animateMotion dur="332.6s" repeatCount="indefinite" path="M192.8 191.6A339.1 135.6 0 1 1 707.2 368.4A339.1 135.6 0 1 1 192.8 191.6"/>
 <circle class="st" r="14.4" fill="url(#s4)" style="animation-delay:-2.9s"/>
@@ -365,9 +365,7 @@
 <text class="lbl" x="11.4" y="3.5">book-rewrire</text>
 </g>
 <g><animateMotion dur="394.3s" repeatCount="indefinite" path="M70.3 284.5A379.8 151.9 0 1 1 829.7 275.5A379.8 151.9 0 1 1 70.3 284.5"/>
-<circle class="pulse" r="3.5" fill="none" stroke="#3572A5" stroke-width="1.4"/>
 <circle class="st" r="6.4" fill="url(#s4)" style="animation-delay:-0.3s"/>
-<text class="lbl" x="7.5" y="3.5">project-agent-setup-skill</text>
 </g>
 <g><animateMotion dur="403.2s" repeatCount="indefinite" path="M252.5 412.5A385.6 154.2 0 1 1 647.5 147.5A385.6 154.2 0 1 1 252.5 412.5"/>
 <circle class="pulse" r="4.2" fill="none" stroke="#3572A5" stroke-width="1.4"/>
@@ -375,9 +373,9 @@
 <text class="lbl" x="8" y="3.5">cyber-learn</text>
 </g>
 <g><animateMotion dur="412.2s" repeatCount="indefinite" path="M625.6 419.9A391.3 156.5 0 1 1 274.4 140.1A391.3 156.5 0 1 1 625.6 419.9"/>
-<circle class="pulse" r="11.9" fill="none" stroke="#3572A5" stroke-width="1.4"/>
-<circle class="st" r="22.1" fill="url(#s4)" style="animation-delay:-1.2s"/>
-<text class="lbl" x="13.5" y="3.5">behind-image</text>
+<circle class="pulse" r="12.3" fill="none" stroke="#3572A5" stroke-width="1.4"/>
+<circle class="st" r="22.9" fill="url(#s4)" style="animation-delay:-1.2s"/>
+<text class="lbl" x="13.8" y="3.5">behind-image</text>
 </g>
 <g><animateMotion dur="421.3s" repeatCount="indefinite" path="M844.9 296.2A397 158.8 0 1 1 55.1 263.8A397 158.8 0 1 1 844.9 296.2"/>
 <circle class="pulse" r="5.1" fill="none" stroke="#3572A5" stroke-width="1.4"/>
@@ -386,8 +384,8 @@
 </g>
 <text class="big" x="28" y="40">NHANVU0901</text>
 <text class="hud" x="28" y="60">// repo galaxy · radius = age · size = commits</text>
-<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-02</text>
-<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,338</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
+<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-04</text>
+<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,409</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
 <circle cx="835.2" cy="56" r="4" fill="#41b883"/>
 <text class="hud" x="843.2" y="60">Vue</text>
 <circle cx="747.2" cy="56" r="4" fill="#f1e05a"/>
