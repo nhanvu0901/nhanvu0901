@@ -16,11 +16,11 @@
 <!--RECENT:START-->
 | | repo | language | commits | last signal |
 |---|---|---|---|---|
-| 🟢 | [**behind-image**](https://github.com/nhanvu0901/behind-image) | Python | 810 | today |
-| 🟢 | [**comic-book-pipeline**](https://github.com/nhanvu0901/comic-book-pipeline) | Python | 695 | today |
-| 🟡 | [**shiftkey**](https://github.com/nhanvu0901/shiftkey) | Python | 4 | 21d ago |
-| 🟡 | [**book-rewrire**](https://github.com/nhanvu0901/book-rewrire) | Python | 44 | 21d ago |
-| ⚪ | [**cyber-learn**](https://github.com/nhanvu0901/cyber-learn) | Python | 2 | 45d ago |
+| 🟢 | [**behind-image**](https://github.com/nhanvu0901/behind-image) | Python | 811 | today |
+| 🟢 | [**comic-book-pipeline**](https://github.com/nhanvu0901/comic-book-pipeline) | Python | 696 | today |
+| 🟡 | [**shiftkey**](https://github.com/nhanvu0901/shiftkey) | Python | 4 | 22d ago |
+| 🟡 | [**book-rewrire**](https://github.com/nhanvu0901/book-rewrire) | Python | 44 | 22d ago |
+| ⚪ | [**cyber-learn**](https://github.com/nhanvu0901/cyber-learn) | Python | 2 | 46d ago |
 <!--RECENT:END-->
 
 <details>
