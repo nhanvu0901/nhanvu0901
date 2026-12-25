@@ -335,7 +335,7 @@
 </g>
 <g><animateMotion dur="324s" repeatCount="indefinite" path="M497.3 148.1A333.2 133.3 0 1 1 402.7 411.9A333.2 133.3 0 1 1 497.3 148.1"/>
 <circle class="pulse" r="13.7" fill="none" stroke="#3572A5" stroke-width="1.4"/>
-<circle class="st" r="25.4" fill="url(#s4)" style="animation-delay:-2.8s"/>
+<circle class="st" r="25.5" fill="url(#s4)" style="animation-delay:-2.8s"/>
 <text class="lbl" x="14.8" y="3.5">comic-book-pipeline</text>
 </g>
 <g><animateMotion dur="332.6s" repeatCount="indefinite" path="M192.8 191.6A339.1 135.6 0 1 1 707.2 368.4A339.1 135.6 0 1 1 192.8 191.6"/>
@@ -382,8 +382,8 @@
 </g>
 <text class="big" x="28" y="40">NHANVU0901</text>
 <text class="hud" x="28" y="60">// repo galaxy · radius = age · size = commits</text>
-<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-24</text>
-<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,935</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
+<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-25</text>
+<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">51</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,938</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
 <circle cx="835.2" cy="56" r="4" fill="#41b883"/>
 <text class="hud" x="843.2" y="60">Vue</text>
 <circle cx="747.2" cy="56" r="4" fill="#f1e05a"/>
