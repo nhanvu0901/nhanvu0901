@@ -360,7 +360,6 @@
 <circle class="st" r="14.4" fill="url(#s8)" style="animation-delay:-0.8s"/>
 </g>
 <g><animateMotion dur="377.3s" repeatCount="indefinite" path="M242.6 158A368.9 147.5 0 1 1 657.4 402A368.9 147.5 0 1 1 242.6 158"/>
-<circle class="pulse" r="8.9" fill="none" stroke="#3572A5" stroke-width="1.4"/>
 <circle class="st" r="16.5" fill="url(#s4)" style="animation-delay:-1.8s"/>
 <text class="lbl" x="11.4" y="3.5">book-rewrire</text>
 </g>
@@ -376,9 +375,7 @@
 <text class="lbl" x="15" y="3.5">behind-image</text>
 </g>
 <g><animateMotion dur="412.4s" repeatCount="indefinite" path="M839.4 296A391.4 156.6 0 1 1 60.6 264A391.4 156.6 0 1 1 839.4 296"/>
-<circle class="pulse" r="5.1" fill="none" stroke="#3572A5" stroke-width="1.4"/>
 <circle class="st" r="9.4" fill="url(#s4)" style="animation-delay:-1.6s"/>
-<text class="lbl" x="8.6" y="3.5">shiftkey</text>
 </g>
 <g><animateMotion dur="421.3s" repeatCount="indefinite" path="M696.4 155.5A397 158.8 0 1 1 203.6 404.5A397 158.8 0 1 1 696.4 155.5"/>
 <circle class="pulse" r="4.2" fill="none" stroke="#3178c6" stroke-width="1.4"/>
@@ -387,8 +384,8 @@
 </g>
 <text class="big" x="28" y="40">NHANVU0901</text>
 <text class="hud" x="28" y="60">// repo galaxy · radius = age · size = commits</text>
-<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-30</text>
-<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">52</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,980</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
+<text class="hud" x="872" y="40" text-anchor="end">sync 2026-12-31</text>
+<text class="hud" x="28" y="514"><tspan fill="#f8fafc" font-weight="700">52</tspan> stars · <tspan fill="#f8fafc" font-weight="700">1,984</tspan> commits · <tspan fill="#f8fafc" font-weight="700">5</tspan> years in orbit · <tspan fill="#fbbf24">◉</tspan> pulsing = active this month</text>
 <circle cx="835.2" cy="56" r="4" fill="#41b883"/>
 <text class="hud" x="843.2" y="60">Vue</text>
 <circle cx="747.2" cy="56" r="4" fill="#f1e05a"/>
