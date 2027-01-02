@@ -16,11 +16,11 @@
 <!--RECENT:START-->
 | | repo | language | commits | last signal |
 |---|---|---|---|---|
-| 🟢 | [**behind-image**](https://github.com/nhanvu0901/behind-image) | Python | 867 | today |
-| 🟢 | [**comic-book-pipeline**](https://github.com/nhanvu0901/comic-book-pipeline) | Python | 706 | today |
-| 🟢 | [**wabi**](https://github.com/nhanvu0901/wabi) | TypeScript | 59 | 3d ago |
-| 🟢 | [**interview-gemini**](https://github.com/nhanvu0901/interview-gemini) | TypeScript | 2 | 3d ago |
-| ⚪ | [**shiftkey**](https://github.com/nhanvu0901/shiftkey) | Python | 4 | 32d ago |
+| 🟢 | [**behind-image**](https://github.com/nhanvu0901/behind-image) | Python | 879 | today |
+| 🟢 | [**comic-book-pipeline**](https://github.com/nhanvu0901/comic-book-pipeline) | Python | 707 | today |
+| 🟢 | [**wabi**](https://github.com/nhanvu0901/wabi) | TypeScript | 59 | 4d ago |
+| 🟢 | [**interview-gemini**](https://github.com/nhanvu0901/interview-gemini) | TypeScript | 2 | 4d ago |
+| ⚪ | [**shiftkey**](https://github.com/nhanvu0901/shiftkey) | Python | 4 | 33d ago |
 <!--RECENT:END-->
 
 <details>
